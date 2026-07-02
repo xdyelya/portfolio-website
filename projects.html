@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Projects - Elkhan Myrzakhmet</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <nav class="navbar">
+    <div class="container nav-container">
+      <a href="index.html" class="logo">Portfolio</a>
+      <ul class="nav-menu">
+        <li><a href="index.html" class="nav-link">Home</a></li>
+        <li><a href="about.html" class="nav-link">About</a></li>
+        <li><a href="projects.html" class="nav-link">Projects</a></li>
+        <li><a href="contact.html" class="nav-link">Contact</a></li>
+      </ul>
+      <button id="theme-toggle" class="theme-toggle">Dark mode</button>
+      <div class="hamburger" aria-expanded="false">
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+      </div>
+    </div>
+  </nav>
+
+  <section class="section">
+    <div class="container">
+      <h2 class="section-title">My projects</h2>
+      <p style="max-width:700px; margin: -1.5rem auto 3rem auto; text-align:center;">
+        Below are the coursework projects I have built so far this year.
+        This portfolio site itself is one of them.
+      </p>
+
+      <div class="projects-grid">
+
+        <div class="project-card">
+          <div class="project-img"><span>Portfolio Site</span></div>
+          <div class="project-info">
+            <h3>This Portfolio Website</h3>
+            <p>The site you are looking at right now. Built for my Front End
+              Development assignment using HTML, CSS, Bootstrap grid and
+              vanilla JavaScript for the dark mode toggle, mobile nav and
+              form validation.</p>
+            <div class="project-tags">
+              <span>HTML</span>
+              <span>CSS</span>
+              <span>JavaScript</span>
+            </div>
+            <a href="https://github.com/xdyelya/portfolio-website" class="project-link" target="_blank" rel="noopener">View on GitHub &rarr;</a>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <div class="project-img"><span>School Database</span></div>
+          <div class="project-info">
+            <h3>School Management Database</h3>
+            <p>Back end coursework project: an ER diagram and a working
+              PHP + MySQL data entry system for a primary school, hosted
+              on Apache.</p>
+            <div class="project-tags">
+              <span>PHP</span>
+              <span>MySQL</span>
+            </div>
+            <a href="https://github.com/xdyelya/school-management-database-php" class="project-link" target="_blank" rel="noopener">View on GitHub &rarr;</a>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <div class="project-img"><span>Dispatch Algorithm</span></div>
+          <div class="project-info">
+            <h3>Hospital Dispatch Algorithm</h3>
+            <p>Computational Problem Solving coursework: an algorithm for
+              ambulance dispatch, with Big O analysis and a test plan
+              covering stress and edge cases.</p>
+            <div class="project-tags">
+              <span>Python</span>
+              <span>Algorithms</span>
+            </div>
+            <a href="https://github.com/xdyelya/hospital-dispatch-algorithm" class="project-link" target="_blank" rel="noopener">View on GitHub &rarr;</a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <p>&copy; 2026 Elkhan Myrzakhmet. University Academy 92 assignment project.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
